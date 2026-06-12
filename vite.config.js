@@ -13,11 +13,11 @@ export default defineConfig({
     port: 3000,
     proxy: {
       '/api/v1/auth': {
-        target: 'https://auth-service.politecoast-483f3a34.centralindia.azurecontainerapps.io',
+        target: 'https://auth-service.greenbeach-c67d926d.centralindia.azurecontainerapps.io',
         changeOrigin: true,
       },
       '/api/v1/user': {
-        target: 'https://user-service.politecoast-483f3a34.centralindia.azurecontainerapps.io',
+        target: 'https://user-service.greenbeach-c67d926d.centralindia.azurecontainerapps.io',
         changeOrigin: true,
         configure: (proxy) => {
           proxy.on('proxyRes', (proxyRes) => {
@@ -30,11 +30,11 @@ export default defineConfig({
         },
       },
       '/api/v1/company': {
-        target: 'https://company-service.politecoast-483f3a34.centralindia.azurecontainerapps.io',
+        target: 'https://company-service.greenbeach-c67d926d.centralindia.azurecontainerapps.io',
         changeOrigin: true,
       },
       '/api/v1/job': {
-        target: 'https://job-service.politecoast-483f3a34.centralindia.azurecontainerapps.io',
+        target: 'https://job-service.greenbeach-c67d926d.centralindia.azurecontainerapps.io',
         changeOrigin: true,
       },
     },

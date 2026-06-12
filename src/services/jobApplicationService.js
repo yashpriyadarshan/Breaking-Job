@@ -9,7 +9,7 @@
  *   - ApplicationStatus enum: PENDING, REVIEWING, INTERVIEWING, ACCEPTED, REJECTED
  */
 
-const API_URL = 'https://job-service.politecoast-483f3a34.centralindia.azurecontainerapps.io/api/v1/job-applications';
+const API_URL = 'https://job-service.greenbeach-c67d926d.centralindia.azurecontainerapps.io/api/v1/job-applications';
 
 const getAuthHeaders = () => {
   const token = localStorage.getItem('token');  
